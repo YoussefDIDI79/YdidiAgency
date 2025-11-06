@@ -1,0 +1,292 @@
+Crée un site web EXCEPTIONNEL et LUXUEUX bilingue (Arabe/Français) pour "Agence Ydidi", une agence de location de voitures marocaine premium. Ce site doit être LE MEILLEUR jamais vu, avec un design époustouflant inspiré de la culture marocaine moderne.
+🎨 DESIGN VISUEL PREMIUM:
+
+Palette de couleurs : Rouge bordeaux (#8B0000), Or royal (#D4AF37), Blanc crème (#FFF8F0), Noir élégant (#1A1A1A)
+Typographie luxueuse avec animations fluides
+Effets de parallaxe et transitions 3D
+Dégradés dorés et effets glassmorphism
+Patterns géométriques marocains subtils en arrière-plan
+Micro-animations sur tous les éléments interactifs
+Mode sombre/clair automatique
+
+📱 HEADER SOPHISTIQUÉ:
+
+Logo animé "Agence Ydidi" avec calligraphie arabe élégante
+Navigation sticky avec effet de flou au scroll
+Toggle langue (AR/FR) avec animation de flag
+Icônes dorées pour chaque section
+Bouton CTA "Réservation Express" pulsant
+Badge "100% Marocain" avec fierté nationale
+Menu hamburger animé pour mobile
+
+🏠 PAGE D'ACCUEIL SPECTACULAIRE:
+
+Hero section FULLSCREEN avec vidéo/slider de:
+
+Routes panoramiques du Maroc (Atlas, désert, côtes)
+Voitures de luxe en mouvement
+Paysages marocains iconiques
+
+
+Overlay avec pattern zellige marocain transparent
+Slogan en arabe : "رحلتك تبدأ من هنا - استأجر أفضل السيارات في المغرب"
+Slogan en français : "Votre voyage commence ici - Louez les meilleures voitures au Maroc"
+3 boutons CTA:
+
+"احجز الآن / Réserver" (doré pulsant)
+"استكشف السيارات / Découvrir" (transparent bordure dorée)
+"اتصل بنا / Contact" (rouge bordeaux)
+
+
+Compteurs animés:
+
++5000 clients satisfaits
++50 voitures disponibles
+15 villes couvertes
+Note 4.9/5 étoiles
+
+
+Barre de recherche rapide : Ville départ / Ville retour / Dates / Type voiture
+
+✨ SECTION AVANTAGES (nouvelle section):
+
+Grid de 8 cartes avec icônes animées:
+
+🚗 Voitures récentes (- de 2 ans)
+🛡️ Assurance tous risques incluse
+💳 Paiement flexible (espèces, carte, virement)
+🔧 Assistance 24/7 partout au Maroc
+🎁 Réductions long terme
+⛽ Options carburant flexibles
+📍 Livraison à domicile/aéroport
+👥 Chauffeur disponible sur demande
+
+
+Chaque carte avec hover effect 3D
+
+🏢 À PROPOS ENRICHI:
+
+Timeline interactive de l'histoire de l'agence
+Vidéo de présentation de l'équipe
+Certifications et partenariats (logos)
+Mission : "Rendre chaque trajet mémorable"
+Valeurs : Confiance, Excellence, Authenticité marocaine
+Photos du siège social à Khénifra
+Témoignages clients avec photos (5 étoiles)
+Statistiques impressionnantes avec animations
+
+🚗 CATALOGUE VOITURES PREMIUM:
+Catégories avec onglets:
+
+Économiques : Dacia Logan (280 DH), Dacia Sandero (300 DH)
+Citadines : Peugeot 208 (350 DH), Renault Clio (340 DH), Hyundai i10 (320 DH)
+Berlines : Peugeot 301 (400 DH), Toyota Corolla (450 DH), Skoda Octavia (500 DH)
+SUV : Hyundai Tucson (600 DH), Dacia Duster (550 DH), Peugeot 3008 (700 DH)
+Luxe : Mercedes Classe C (1200 DH), BMW Série 3 (1300 DH), Audi A4 (1400 DH)
+Familles : Dacia Lodgy 7 places (550 DH), Peugeot Partner (500 DH)
+
+Chaque carte voiture affiche:
+
+Photo HD avec carousel (3-5 images)
+Nom + année du modèle
+Prix par jour EN GROS avec effet doré
+Badges : "Populaire", "Nouveau", "Promo -20%"
+Spécifications avec icônes:
+
+Transmission (Manuelle/Automatique)
+Carburant (Essence/Diesel)
+Nombre de places
+Climatisation
+Bluetooth/GPS
+Coffre (litres)
+
+
+Note clients (étoiles)
+Bouton "Réserver maintenant" + "Détails"
+Modal de détails complets avec galerie photos
+
+🎯 TARIFS ET OFFRES SPÉCIALES:
+
+Tableau comparatif des tarifs (1 jour / 3 jours / 7 jours / 30 jours)
+Offres du moment avec countdown timer:
+
+"Promo Ramadan : -25%"
+"Weekend prolongé : 3 jours = prix de 2"
+"Mois complet : -30%"
+
+
+Code promo animé
+Garantie meilleur prix
+
+📅 FORMULAIRE RÉSERVATION AVANCÉ:
+
+Design en plusieurs étapes (wizard):
+
+Sélection voiture : Grid avec filtres
+Dates et lieux : Calendrier interactif, autocomplete villes
+Options supplémentaires : GPS (+50 DH), Siège bébé (+30 DH), Chauffeur (+500 DH/jour), Assurance Premium (+100 DH/jour)
+Informations client : Nom, Email, Téléphone, WhatsApp, CIN/Passeport
+Récapitulatif : Calcul automatique du total avec détails
+
+
+Validation en temps réel avec messages d'erreur élégants
+Barre de progression visuelle
+Calcul automatique du prix total avec taxes
+Options de paiement : À l'agence / En ligne / Virement
+Confirmation avec numéro de réservation généré
+Email/SMS de confirmation simulé
+Bouton "Télécharger le reçu PDF"
+
+🗺️ SECTION DESTINATIONS POPULAIRES (nouvelle):
+
+Cartes interactives des villes desservies:
+
+Rabat, Casablanca, Marrakech, Fès, Tanger, Agadir
+Khénifra (siège), Béni Mellal, Meknès, Oujda
+Essaouira, Ouarzazate, Errachidia, Ifrane, Tétouan
+
+
+Photo + description courte pour chaque ville
+Temps de trajet depuis Khénifra
+Conseils de voyage
+
+💬 TÉMOIGNAGES CLIENTS:
+
+Slider automatique de 10+ avis avec:
+
+Photo client (avatar généré)
+Nom + ville
+Note 5 étoiles
+Commentaire en arabe et français
+Date de location
+Voiture louée
+
+
+Badge "Vérifié" pour authenticité
+Lien vers page Google Reviews
+
+❓ FAQ COMPLÈTE (nouvelle section):
+Accordion avec 15+ questions:
+
+Documents nécessaires pour louer ?
+Âge minimum du conducteur ?
+Assurance incluse ?
+Politique d'annulation ?
+Kilométrage illimité ?
+Peut-on traverser les frontières ?
+Caution demandée ?
+Carburant (plein à plein) ?
+Frais cachés ?
+Livraison à l'aéroport ?
+
+📞 CONTACT ULTRA-COMPLET:
+
+Formulaire élégant avec :
+
+Type de demande (dropdown) : Réservation, Information, Réclamation, Partenariat
+Sujet + Message
+Upload fichier (permis, CIN)
+
+
+Informations de contact avec icônes animées:
+
+📍 Adresse : Av. Mohammed V, Khénifra 54000, Maroc
+📞 Tél fixe : +212 5XX-XXXXXX
+📱 Mobile/WhatsApp : +212 6XX-XXXXXX
+✉️ Email : contact@agenceydidi.ma
+🕒 Horaires : Lun-Dim 8h-20h
+
+
+Google Maps interactif centré sur Khénifra
+Boutons réseaux sociaux vibrants:
+
+Facebook (@AgenceYdidiMaroc)
+Instagram (@agence.ydidi)
+WhatsApp (chat direct)
+TikTok (nouveau)
+YouTube (vidéos)
+
+
+
+💬 WIDGETS FLOTTANTS:
+
+Bouton WhatsApp en bas à droite (vert pulsant)
+Bouton "Appel rapide" en bas à gauche (rouge)
+Chat bot "Yassine" assistant virtuel (icône animée)
+Bouton "Scroll to top" qui apparaît après scroll
+Badge "Nous sommes en ligne" avec point vert
+
+🏆 SECTION PARTENAIRES:
+
+Logos de : Banques marocaines, Compagnies d'assurance, Marques automobiles
+Certifications : ISO, Fédération marocaine des agences de location
+
+📰 BLOG/ACTUALITÉS (nouvelle section):
+
+3 derniers articles avec images:
+
+"Top 10 routes panoramiques au Maroc"
+"Conseils pour conduire dans le désert"
+"Ramadan : nos offres spéciales"
+
+
+Bouton "Lire tous les articles"
+
+🎉 SECTION PROMO/NEWSLETTER:
+
+Bannière attrayante : "Inscrivez-vous et recevez -10% sur votre première location"
+Champ email avec bouton doré "S'inscrire"
+Compteur d'abonnés : "+2,500 abonnés"
+
+🦶 FOOTER COMPLET:
+
+4 colonnes:
+
+À propos : Logo, description courte, réseaux sociaux
+Liens rapides : Toutes les sections, CGV, Mentions légales, Politique de confidentialité
+Nos voitures : Par catégorie
+Contact : Coordonnées complètes
+
+
+Sous-footer : "© 2025 Agence Ydidi - جميع الحقوق محفوظة | Développé avec ❤️ au Maroc"
+Badges de paiement acceptés : Cash, Visa, Mastercard, Virement
+Indicateurs de confiance : SSL sécurisé, Données protégées
+
+⚙️ FONCTIONNALITÉS TECHNIQUES:
+
+React + Tailwind CSS + Lucide Icons
+RTL parfait pour l'arabe (direction, alignement, mirroring)
+LocalStorage pour préférence langue + favoris
+Responsive 100% (mobile-first)
+Animations Framer Motion / CSS
+Lazy loading des images
+SEO optimisé (meta tags bilingues)
+Performance 95+ sur PageSpeed
+Accessibilité WCAG 2.1
+Dark mode toggle
+Curseur personnalisé
+Particules animées en arrière-plan
+Sons subtils sur interactions (optionnel)
+
+📊 ANALYTICS & TRACKING:
+
+Compteur de visiteurs en temps réel
+Badge "X personnes regardent ce site"
+Popup d'urgence : "3 personnes ont réservé aujourd'hui"
+
+🔔 NOTIFICATIONS & POPUPS:
+
+Popup bienvenue (dismissible)
+Cookie consent (RGPD)
+Offre spéciale (apparaît après 10s)
+Exit intent popup avec promo
+
+Ce site doit être une RÉFÉRENCE absolue dans l'industrie de location de voitures au Maroc, combinant esthétique marocaine authentique et technologie web moderne de pointe. Chaque pixel doit respirer la qualité et le professionnalisme.
+IMPORTANT: Utilise des images placeholder de haute qualité représentant :
+
+Voitures modernes sur routes marocaines
+Paysages iconiques (Atlas, désert, médinas)
+Patrimoine culturel marocain
+Professionnels souriants de l'agence
+
+Rends ce site INOUBLIABLE ! 🚗✨🇲🇦
